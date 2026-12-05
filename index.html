@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vatsal Joshi, FIU computer science student and creative developer. Explore web development, interactive games, design and photography projects.">
+<title>Vatsal Joshi | Creative Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="#home" aria-label="Vatsal Joshi home">VJ<span>.</span></a>
+<div class="nav-actions"><button id="theme" type="button" aria-pressed="false">Light mode</button><button id="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button></div>
+<nav id="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main-content" tabindex="-1">
+<section id="home" class="wrap hero" aria-labelledby="hero-title">
+<div><p class="eyebrow"><span class="dot"></span> COMPUTER SCIENCE / CREATIVE DEVELOPMENT</p><h1 id="hero-title">Hi, I'm<br>Vatsal Joshi<span>.</span></h1><p class="lead">Computer Science Student &amp; Creative Developer</p><p class="muted">I explore the intersection of code, design and visual storytelling through websites, interactive games and photography.</p><div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button" href="#contact">Get in touch</a></div><p class="location">BASED IN MIAMI, FL · FIU</p></div>
+<figure class="portrait"><img src="images/profile.jpg" width="720" height="800" alt="Graphic placeholder displaying the initials VJ"><figcaption>01 / Profile placeholder</figcaption></figure>
+</section>
+<section id="about" class="band"><div class="wrap section-layout"><div><p class="eyebrow">01 / ABOUT ME</p><h2>Curiosity meets<br>creative thinking.</h2></div><div><p>I'm a computer science student at Florida International University interested in software development, web development, game development and creative design. I enjoy building experiences that combine technical problem-solving with a strong visual identity.</p><p>Outside of programming, I explore film and digital photography, especially street scenes and skateboarding. These interests influence how I approach composition, interaction and visual storytelling.</p><p>My goal is to keep developing my technical skills and contribute to meaningful software and interactive projects.</p><div class="tags"><span>Software</span><span>Web</span><span>Games</span><span>Photography</span></div></div></div></section>
+<section id="skills" class="wrap section"><p class="eyebrow">02 / SKILLS</p><h2>My toolkit.</h2><p class="muted">Technologies and creative practices I am developing through coursework and personal projects.</p><table><caption>Technical and creative skills</caption><thead><tr><th scope="col">Area</th><th scope="col">Tools / skills</th><th scope="col">Application</th></tr></thead><tbody><tr><th scope="row">Web</th><td>HTML, CSS, JavaScript</td><td>Responsive interfaces</td></tr><tr><th scope="row">Software</th><td>Programming, Git</td><td>Problem-solving</td></tr><tr><th scope="row">3D / games</th><td>Three.js, Blender</td><td>Interactive scenes</td></tr><tr><th scope="row">Design</th><td>UI/UX, typography</td><td>Visual systems</td></tr><tr><th scope="row">Photography</th><td>Film, digital editing</td><td>Visual storytelling</td></tr></tbody></table></section>
+<section id="projects" class="band"><div class="wrap section"><p class="eyebrow">03 / SELECTED WORK</p><h2>Ideas in motion.</h2><p class="muted">A selection of personal projects and ongoing creative explorations.</p><div class="filter"><label for="category">Filter projects</label><select id="category"><option value="all">All projects</option><option value="Web">Web</option><option value="Game">Game</option><option value="Photography">Photography</option></select><p id="project-count" aria-live="polite"></p></div><div id="gallery" class="gallery"></div><noscript><p>Enable JavaScript to view the interactive project gallery.</p></noscript></div></section>
+<section id="contact" class="wrap section section-layout"><div><p class="eyebrow">04 / CONTACT</p><h2>Let's connect.</h2><p class="muted">Interested in a project, internship opportunity or creative collaboration? Use this demonstration form to compose a message.</p><p class="note">This portfolio form validates locally. It does not send or store your personal information.</p></div>
+<form id="contact-form" novalidate><p class="muted">Fields marked * are required.</p>
+<label for="name">Name *</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="80" pattern=".*\S.*" aria-describedby="name-error"><span class="error" id="name-error"></span>
+<label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="email-error"><span class="error" id="email-error"></span>
+<label for="topic">Topic *</label><select id="topic" name="topic" required aria-describedby="topic-error"><option value="">Choose a topic</option><option>Internship</option><option>Project collaboration</option><option>General inquiry</option></select><span class="error" id="topic-error"></span>
+<fieldset><legend>Preferred contact method</legend><label class="choice"><input type="radio" name="method" value="email" checked> Email</label><label class="choice"><input type="radio" name="method" value="other"> Discuss later</label></fieldset>
+<label for="message">Message *</label><textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="message-error"></textarea><span class="error" id="message-error"></span>
+<label class="choice"><input id="consent" type="checkbox" required aria-describedby="consent-error"> I understand this is a demonstration form. *</label><span class="error" id="consent-error"></span>
+<button class="button primary" type="submit">Validate message</button><p id="feedback" role="status" aria-live="polite"></p></form></section>
+</main><footer><div class="wrap footer-row"><p>© 2026 Vatsal Joshi · COP 3835</p><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
