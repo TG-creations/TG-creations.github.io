@@ -5,9 +5,9 @@ A personal portfolio for a computer science student and creative developer, feat
 
 ## Links
 - GitHub Repository URL: https://github.com/TG-creations/TG-creations.github.io
-- Published Website URL: https://TG-creations.github.io/
+- Published Website URL: https://tg-creations.github.io/
 
-These are the intended URLs; verify they work publicly after deployment.
+The repository is public and GitHub Pages is deployed from `main` / `/(root)`. The live website was opened and tested on December 5, 2026.
 
 ## Technologies and features
 - Semantic HTML5, external CSS3 and vanilla JavaScript; no dependencies.
@@ -25,4 +25,4 @@ Extract the ZIP, open `index.html` in a browser, or serve the folder with `pytho
 Create a public repository named `TG-creations.github.io`, add the files at the root on `main`, then enable Settings > Pages > Deploy from a branch > main > /(root). Verify the published URL in a signed-out browser. Make at least five meaningful commits, for example HTML, CSS, JS, image assets, and documentation. Do not overwrite existing work without reviewing it.
 
 ## Documentation and testing
-`wireframes/` contains low- and high-fidelity homepage designs. `documentation/` contains performance and usability worksheets. JavaScript syntax has been checked with Node. Browser navigation was blocked in the authoring environment; actual browser, Lighthouse, usability and published-site results must be recorded before submission. See the reports for procedures. Review and understand the source and comply with course AI/tool policies.
+`wireframes/` contains low- and high-fidelity homepage designs. `documentation/` contains performance and usability reports with recorded results. JavaScript syntax passed Node checking. Chrome and Edge functionality tests were reported as passed. Responsive layouts were checked at 375px, 768px and 1280px. The mobile Lighthouse audit before the branding update scored 100 Performance, 100 Accessibility, 96 Best Practices and 100 SEO. The navigation brand was updated to the full name following participant feedback; the updated desktop and mobile headers were visually verified. See the reports for scope and limitations. Review and understand the source and comply with course AI/tool policies.
